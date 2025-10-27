@@ -1,0 +1,17 @@
+C:\Users\User\source\repos\BaiLab01\BaiLab01\bin\Debug\BaiLab01.exe.config
+C:\Users\User\source\repos\BaiLab01\BaiLab01\bin\Debug\BaiLab01.exe
+C:\Users\User\source\repos\BaiLab01\BaiLab01\bin\Debug\BaiLab01.pdb
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.Bai01.resources
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.Bai02.resources
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.Bai03.resources
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.Bai05.resources
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.Bai06.resources
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.Bai07.resources
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.Bai08.resources
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.GiaoDien.resources
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.Properties.Resources.resources
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.csproj.GenerateResource.cache
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.exe
+C:\Users\User\source\repos\BaiLab01\BaiLab01\obj\Debug\BaiLab01.pdb
